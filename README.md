@@ -7,7 +7,7 @@ I'm a PhD student in cancer genomics, currently focusing on computational biolog
 
 My PhD project focuses on analyzing genomic and epigenetic alterations in histologically normal tissue adjacent to breast and bladder tumors to understand the affected organ as a whole in the context of cancer, identifying early-detection markers and reconstructing clonal lineages.
 
-My broader interests include the role of ageing, inflammation and lifestyle factors in cancer, cancer metabolism and exploring novel therapeutic directions/drug discovery.
+My broader interests include women's diseases (female cancers, endometriosis, PMOS) in the broader context of systemic and cellular metabolism.
 
 ### Core skills
 
